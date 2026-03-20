@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.tar
+*.tar.gz
+*.tgz
+checkpoints/
+*.pt
+xbd_data/
+xview2_pred/
+xview2_targ/
+carousel_assets/
+.DS_Store
